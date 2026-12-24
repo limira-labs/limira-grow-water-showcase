@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Автополив для трёх горшков. LIMIRA GROW WATER</title>
+<meta name="description" content="Прибор LIMIRA GROW WATER сам поливает три растения: у каждого свой насос и два щупа влажности в земле.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0b0d10">
+<link rel="stylesheet" href="day_v3c/day.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl"></canvas>
+  <div id="shade"></div>
+  <svg id="lead" aria-hidden="true"></svg>
+  <div id="tags"></div>
+  <header id="info">
+    <div id="clockBox"><b id="clock">14:30</b><span id="place" class="cap" data-s="date"></span></div>
+    <div id="title"><h1 data-s="headline"></h1>
+      <p id="say"></p>
+      <button id="tour" class="cap" type="button" data-s="how_it_works"></button> <button id="kitBtn" class="cap" type="button" data-s="parts_link" aria-expanded="false"></button> <button id="calcBtn" class="cap" type="button" data-s="calc_title" aria-expanded="false"></button>
+      <div id="kit" hidden><p data-s="parts_main"></p><p data-s="parts_extra"></p><p id="credits" lang="en" style="font-size:.8em;opacity:.75">3D models, modified: <a style="color:inherit" rel="nofollow noopener" target="_blank" href="https://sketchfab.com/3d-models/1f81be426d4248429e0b13acc7c8d8ce">Bonsai Tree</a> by Brian Trepanier, <a style="color:inherit" rel="nofollow noopener" target="_blank" href="https://sketchfab.com/3d-models/63d7409a7ac1409bbb05daced8785321">Cypripedioideae</a> by Kazi (@adishakti), <a style="color:inherit" rel="nofollow noopener" target="_blank" href="https://sketchfab.com/3d-models/77c1c0d0d4d8487ebac4560519f1c7fb">Carolina Reaper</a> by samhodge, <a style="color:inherit" rel="nofollow noopener" target="_blank" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Pump: roznerd, GrabCAD.</p><button id="kitX" class="cap" type="button" data-s="close"></button></div></div>
+  </header>
+  <section id="read" data-l="readings_label"><div id="pots"></div><div id="facts"></div></section>
+  <div id="hots"></div>
+  <article id="node" hidden aria-live="polite"><h2></h2><p></p><b></b><button id="nodeX" class="cap" type="button" data-s="close"></button></article>
+  <div id="chips" role="radiogroup" data-l="color_label"></div>
+  <div id="chipName" class="cap"></div>
+  <div id="tip" class="cap"></div>
+  <button id="play" type="button" data-l="day_play"></button>
+  <div id="scale"><div id="rail"></div></div>
+  <div id="lens" hidden><i></i><p id="lensText"></p></div>
+  <div id="load"><i></i></div>
+</div>
+<div id="svh" aria-hidden="true"></div>
+<main id="more" hidden>
+  <section id="calc"><h2 data-s="calc_title"></h2>
+    <div class="ans"><span class="cap" data-s="calc_days"></span><output id="calcDays"></output></div>
+    <div class="row"><span class="cap" data-s="calc_pots"></span><div id="calcPots" role="radiogroup" data-l="calc_pots"></div></div>
+    <label class="row"><span class="cap" data-s="calc_litres"></span><b id="calcL"></b><input id="inL" type="range" min="1" max="16" step="0.5" value="16"></label>
+    <label class="row"><span class="cap" data-s="calc_daily"></span><b id="calcD"></b><input id="inD" type="range" min="0.05" max="2" step="0.05" value="0.65"></label>
+    <p id="calcRest"></p><p data-s="calc_note"></p><button id="calcX" class="cap" type="button" data-s="close"></button></section>
+  <section id="what"><h2 data-s="if_title"></h2><div><button id="ifLeak" class="cap" type="button" data-s="if_leak"></button><button id="ifEmpty" class="cap" type="button" data-s="if_empty"></button></div></section>
+</main>
+<div id="open" hidden role="dialog" data-l="device_open_label">
+  <canvas id="openGl"></canvas>
+  <svg id="openLead" aria-hidden="true"></svg>
+  <div id="openTags"></div>
+  <div id="openLoad" data-s="model_loading"></div>
+  <div id="openHint" data-s="device_open_hint"></div>
+  <div id="openBar"><div id="openChips" role="radiogroup" data-l="color_label"></div><button id="openBtn" type="button" data-s="open_button"></button></div>
+</div>
+<div id="unit" hidden role="dialog" data-l="pumps_open_label">
+  <canvas id="unitGl"></canvas>
+  <svg id="unitLead" aria-hidden="true"></svg>
+  <div id="unitTags"></div>
+  <div id="unitLoad" data-s="model_loading"></div>
+  <div id="unitHint" data-s="pumps_open_hint"></div>
+  <div id="unitBar"><div id="unitChips" role="radiogroup" data-l="color_label"></div><button id="unitBtn" type="button" data-s="open_button"></button></div>
+</div>
+<div hidden><canvas id="oledScene" width="128" height="64"></canvas><canvas id="oledLens" width="128" height="64"></canvas><canvas id="oledLean" width="128" height="64"></canvas></div>
+<script>window.LIVE = { a: {}, w: {}, done: function (n) { (this.w[n] || []).forEach(function (f) { f(); }); this.w[n] = true; } };</script>
+<script src="day_v3c/rec.js"></script>
+<script src="day_v2c/strings.js"></script>
+<script src="day_v3c/strings_v3.js"></script>
+<script src="day_v3c/app.js"></script>
+</body>
+</html>
